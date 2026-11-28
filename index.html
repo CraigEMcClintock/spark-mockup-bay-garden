@@ -199,6 +199,9 @@
     .credits a { color: inherit; text-decoration: underline; }
     .sample-tag { margin-top: 14px; font-size: 0.8rem; opacity: 0.7; }
 
+    img.remote-hero {
+      width: 180%; max-width: none; height: 100%; object-fit: cover; object-position: left center;
+    }
     @media (max-width: 860px) {
       nav ul { display: none; }
       .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
@@ -251,7 +254,7 @@
   <main id="main">
     <section class="hero" id="top">
       <div class="hero-bg">
-        <img src="photos/hero-backyard.jpg" alt="Sample photo of a sunny California yard with freshly installed synthetic grass" width="1600" height="900" />
+        <img src="photos/hero-backyard.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Artificial_turf_yard_in_Sonoma%2C_California_-_Sarah_Stierch.jpg/1920px-Artificial_turf_yard_in_Sonoma%2C_California_-_Sarah_Stierch.jpg" alt="Sample photo of a sunny California yard with freshly installed synthetic grass" width="1600" height="900" />
       </div>
       <div class="hero-inner">
         <p class="eyebrow">Hayward · East Bay · Césped sintético</p>
@@ -273,7 +276,7 @@
           <p class="section-intro" data-en="Bay Garden's Synthetic Grass Installation is based in Hayward and serves homeowners around the East Bay. This sample page is built from the public Google listing. The photos on this page are demo images, not Bay Garden job photos — yours can replace them anytime." data-es="Bay Garden's Synthetic Grass Installation está en Hayward y atiende a familias del East Bay. Esta página de muestra se armó con la ficha pública de Google. Las fotos son imágenes de demostración, no trabajos de Bay Garden; las suyas pueden reemplazarlas cuando quiera.">Bay Garden's Synthetic Grass Installation is based in Hayward and serves homeowners around the East Bay. This sample page is built from the public Google listing. The photos on this page are demo images, not Bay Garden job photos — yours can replace them anytime.</p>
         </div>
         <aside class="about-card">
-          <img src="photos/front-yard.jpg" alt="Sample photo of a front yard with synthetic grass and a curved planting bed" width="1333" height="1000" />
+          <img src="photos/front-yard.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/0/02/Artificial_grass_in_the_front_yard.jpg" alt="Sample photo of a front yard with synthetic grass and a curved planting bed" width="1333" height="1000" />
           <h3 data-en="A better backyard, without the weekly chore." data-es="Un mejor patio, sin la tarea de cada semana.">A better backyard, without the weekly chore.</h3>
           <p data-en="Synthetic turf is a practical fit for East Bay summers: less watering, no mowing, and a yard that stays usable for kids, pets, and weekend gatherings." data-es="El césped sintético encaja bien con los veranos del East Bay: menos riego, sin cortar el pasto, y un patio listo para niños, mascotas y reuniones de fin de semana.">Synthetic turf is a practical fit for East Bay summers: less watering, no mowing, and a yard that stays usable for kids, pets, and weekend gatherings.</p>
           <p data-en="Call or send a few photos of your yard to get a straightforward quote." data-es="Llame o envíe unas fotos de su patio para recibir una cotización clara.">Call or send a few photos of your yard to get a straightforward quote.</p>
@@ -287,23 +290,23 @@
         <p class="section-intro" data-en="Sample photos, your project photos go here. These are free-license demo pictures so you can see the layout — they are not Bay Garden's own jobs." data-es="Fotos de muestra; aquí irían las fotos de sus trabajos. Son imágenes de demostración con licencia libre, para ver el diseño de la página; no son trabajos de Bay Garden.">Sample photos, your project photos go here. These are free-license demo pictures so you can see the layout — they are not Bay Garden's own jobs.</p>
         <div class="gallery-grid">
           <figure class="shot wide">
-            <img src="photos/hero-backyard.jpg" alt="Sample photo: California backyard with lush synthetic turf" width="1600" height="900" />
+            <img src="photos/hero-backyard.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Artificial_turf_yard_in_Sonoma%2C_California_-_Sarah_Stierch.jpg/1920px-Artificial_turf_yard_in_Sonoma%2C_California_-_Sarah_Stierch.jpg" alt="Sample photo: California backyard with lush synthetic turf" width="1600" height="900" />
             <figcaption><strong data-en="Backyard turf" data-es="Césped en el patio">Backyard turf</strong><span data-en="A residential yard that stays green in the sun." data-es="Un patio residencial que se mantiene verde bajo el sol.">A residential yard that stays green in the sun.</span></figcaption>
           </figure>
           <figure class="shot wide">
-            <img src="photos/putting-green.jpg" alt="Sample photo: backyard putting green of artificial grass" width="1200" height="1269" />
+            <img src="photos/putting-green.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Artificial_Putting_Green.JPG/1920px-Artificial_Putting_Green.JPG" alt="Sample photo: backyard putting green of artificial grass" width="1200" height="1269" />
             <figcaption><strong data-en="Putting green" data-es="Green de putting">Putting green</strong><span data-en="A compact backyard green with a true playing surface." data-es="Un green compacto de patio, con una superficie uniforme.">A compact backyard green with a true playing surface.</span></figcaption>
           </figure>
           <figure class="shot">
-            <img src="photos/front-yard.jpg" alt="Sample photo: front-yard artificial grass installation" width="1333" height="1000" />
+            <img src="photos/front-yard.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/0/02/Artificial_grass_in_the_front_yard.jpg" alt="Sample photo: front-yard artificial grass installation" width="1333" height="1000" />
             <figcaption><strong data-en="Front-yard makeover" data-es="Renovación del frente">Front-yard makeover</strong><span data-en="A finished entry lawn with planting beds and a clean edge." data-es="Un césped de entrada terminado, con jardineras y un borde limpio.">A finished entry lawn with planting beds and a clean edge.</span></figcaption>
           </figure>
           <figure class="shot">
-            <img src="photos/play-area.jpg" alt="Sample photo: play area with trampoline on artificial grass" width="1400" height="934" />
+            <img src="photos/play-area.jpg" data-fallback="https://images.pexels.com/photos/11669598/pexels-photo-11669598.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Sample photo: play area with trampoline on artificial grass" width="1400" height="934" />
             <figcaption><strong data-en="Kids' play area" data-es="Área de juego para niños">Kids' play area</strong><span data-en="A soft, even surface for play — sample photo, not a local job." data-es="Una superficie suave y nivelada para jugar; foto de muestra, no es un trabajo local.">A soft, even surface for play — sample photo, not a local job.</span></figcaption>
           </figure>
           <figure class="shot">
-            <img src="photos/patio-turf.jpg" alt="Sample photo: patio seating on synthetic grass" width="1000" height="1500" />
+            <img src="photos/patio-turf.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/5/51/Artificial_Grass_-_PerfectLawn_Series_-_Balcony_Makeover.jpg" alt="Sample photo: patio seating on synthetic grass" width="1000" height="1500" />
             <figcaption><strong data-en="Patio and small spaces" data-es="Patios y espacios pequeños">Patio and small spaces</strong><span data-en="Turf also works on patios, balconies, and tight outdoor rooms." data-es="El césped también funciona en patios, balcones y espacios chicos.">Turf also works on patios, balconies, and tight outdoor rooms.</span></figcaption>
           </figure>
         </div>
@@ -317,42 +320,42 @@
         <p class="section-intro" data-en="The Google listing names this business for synthetic grass installation. The offerings below are typical turf services and can be edited to match the work you actually take on." data-es="La ficha de Google presenta este negocio como instalación de césped sintético. Los servicios de abajo son los típicos de este oficio y se pueden ajustar a lo que usted realmente ofrece.">The Google listing names this business for synthetic grass installation. The offerings below are typical turf services and can be edited to match the work you actually take on.</p>
         <div class="services-grid">
           <article class="card">
-            <img src="photos/front-yard.jpg" alt="" width="1333" height="1000" />
+            <img src="photos/front-yard.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/0/02/Artificial_grass_in_the_front_yard.jpg" alt="" width="1333" height="1000" />
             <div class="card-body">
               <h3 data-en="Artificial grass installation" data-es="Instalación de césped artificial">Artificial grass installation</h3>
               <p data-en="Front yards, backyards, and side lawns measured, prepped, and installed to look natural and drain well." data-es="Patios delanteros, traseros y laterales: medición, preparación e instalación para un acabado natural y buen drenaje.">Front yards, backyards, and side lawns measured, prepped, and installed to look natural and drain well.</p>
             </div>
           </article>
           <article class="card">
-            <img src="photos/turf-closeup.jpg" alt="" width="1000" height="750" />
+            <img src="photos/turf-closeup.jpg" data-fallback="https://images.pexels.com/photos/14169364/pexels-photo-14169364.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" width="1000" height="750" />
             <div class="card-body">
               <h3 data-en="Pet turf" data-es="Césped para mascotas">Pet turf</h3>
               <p data-en="Durable, easy-to-rinse turf made for dogs — a cleaner yard that stays green year-round." data-es="Césped resistente y fácil de enjuagar, pensado para perros: un patio más limpio que se mantiene verde todo el año.">Durable, easy-to-rinse turf made for dogs — a cleaner yard that stays green year-round.</p>
             </div>
           </article>
           <article class="card">
-            <img src="photos/putting-green.jpg" alt="" width="1200" height="1269" />
+            <img src="photos/putting-green.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Artificial_Putting_Green.JPG/1920px-Artificial_Putting_Green.JPG" alt="" width="1200" height="1269" />
             <div class="card-body">
               <h3 data-en="Putting greens" data-es="Greens de putting">Putting greens</h3>
               <p data-en="Custom backyard putting greens with a true roll, sized to the space you have." data-es="Greens de putting a la medida de su patio, con un rodado uniforme.">Custom backyard putting greens with a true roll, sized to the space you have.</p>
             </div>
           </article>
           <article class="card">
-            <img src="photos/play-area.jpg" alt="" width="1400" height="934" />
+            <img src="photos/play-area.jpg" data-fallback="https://images.pexels.com/photos/11669598/pexels-photo-11669598.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" width="1400" height="934" />
             <div class="card-body">
               <h3 data-en="Playground turf" data-es="Césped para áreas de juego">Playground turf</h3>
               <p data-en="Soft, even play surfaces for kids' areas, daycares, and school yards." data-es="Superficies suaves y niveladas para zonas de niños, guarderías y patios escolares.">Soft, even play surfaces for kids' areas, daycares, and school yards.</p>
             </div>
           </article>
           <article class="card">
-            <img src="photos/hero-backyard.jpg" alt="" width="1600" height="900" />
+            <img src="photos/hero-backyard.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Artificial_turf_yard_in_Sonoma%2C_California_-_Sarah_Stierch.jpg/1920px-Artificial_turf_yard_in_Sonoma%2C_California_-_Sarah_Stierch.jpg" alt="" width="1600" height="900" />
             <div class="card-body">
               <h3 data-en="Backyard makeovers" data-es="Renovación de patios">Backyard makeovers</h3>
               <p data-en="Replace a tired or patchy lawn with a finished outdoor space that looks good every day." data-es="Cambie un césped cansado o parcheado por un espacio exterior que se vea bien todos los días.">Replace a tired or patchy lawn with a finished outdoor space that looks good every day.</p>
             </div>
           </article>
           <article class="card">
-            <img src="photos/patio-turf.jpg" alt="" width="1000" height="1500" />
+            <img src="photos/patio-turf.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/5/51/Artificial_Grass_-_PerfectLawn_Series_-_Balcony_Makeover.jpg" alt="" width="1000" height="1500" />
             <div class="card-body">
               <h3 data-en="Turf maintenance" data-es="Mantenimiento del césped">Turf maintenance</h3>
               <p data-en="Brushing, rinsing, and simple upkeep so the lawn stays soft and upright after years of use." data-es="Cepillado, enjuague y un mantenimiento sencillo para que el césped se mantenga suave y erguido con el paso de los años.">Brushing, rinsing, and simple upkeep so the lawn stays soft and upright after years of use.</p>
@@ -472,6 +475,16 @@
 
   <script>
     (function () {
+
+      document.querySelectorAll("img[data-fallback]").forEach(function (img) {
+        img.addEventListener("error", function () {
+          if (img.getAttribute("data-fellback")) return;
+          img.setAttribute("data-fellback", "1");
+          if (img.closest(".hero-bg")) img.classList.add("remote-hero");
+          img.src = img.getAttribute("data-fallback");
+        });
+      });
+
       var lang = "en";
       var btn = document.getElementById("langBtn");
       var header = document.querySelector("header");
