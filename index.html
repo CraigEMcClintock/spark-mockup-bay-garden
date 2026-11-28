@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bay Garden's Synthetic Grass Installation | Hayward, CA</title>
+  <meta name="description" content="Synthetic grass installation in Hayward and the East Bay. Green lawns that stay beautiful in the California sun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --turf-deep: #0b2a1c;
+      --turf-dark: #123d28;
+      --turf: #1c6b3c;
+      --turf-mid: #2b8a4e;
+      --leaf: #3fa35c;
+      --sun: #f2c14e;
+      --sun-soft: #f8de8a;
+      --sand: #f7f1e6;
+      --cream: #fffaf2;
+      --ink: #14231b;
+      --muted: #4b5d53;
+      --line: rgba(20, 35, 27, 0.12);
+      --white: #ffffff;
+      --shadow: 0 18px 40px rgba(11, 42, 28, 0.12);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Outfit, "Segoe UI", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.55;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .skip {
+      position: absolute; left: -999px; top: 8px; background: var(--sun); color: var(--ink);
+      padding: 8px 12px; border-radius: 8px; z-index: 20;
+    }
+    .skip:focus { left: 8px; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(247, 241, 230, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; min-height: 72px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .mark {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: linear-gradient(160deg, var(--leaf), var(--turf-dark));
+      display: grid; place-items: center; box-shadow: 0 6px 16px rgba(18, 61, 40, 0.25);
+      flex-shrink: 0;
+    }
+    .brand-name { font-family: Fraunces, Georgia, serif; font-weight: 650; font-size: 1.05rem; line-height: 1.15; }
+    .brand-name span { display: block; font-family: Outfit, sans-serif; font-weight: 500; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+    nav ul { display: flex; gap: 18px; list-style: none; font-size: 0.95rem; font-weight: 500; }
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--turf); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .lang-toggle {
+      border: 1px solid var(--line); background: var(--white); color: var(--ink);
+      border-radius: 999px; padding: 8px 12px; font: inherit; font-weight: 600; font-size: 0.85rem;
+      cursor: pointer; min-height: 44px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; border: 0; cursor: pointer; font: inherit; font-weight: 600;
+      border-radius: 999px; min-height: 44px; padding: 10px 18px;
+    }
+    .btn-sun { background: var(--sun); color: var(--turf-deep); }
+    .btn-sun:hover { background: var(--sun-soft); }
+    .btn-green { background: var(--turf); color: var(--white); }
+    .btn-green:hover { background: var(--turf-mid); }
+    .btn-ghost { background: transparent; color: var(--cream); border: 1px solid rgba(255,255,255,0.45); }
+    .menu-btn {
+      display: none; border: 1px solid var(--line); background: var(--white);
+      border-radius: 10px; width: 44px; height: 44px; cursor: pointer;
+    }
+
+    .hero {
+      position: relative; min-height: min(88vh, 820px);
+      color: var(--cream); display: flex; align-items: flex-end;
+    }
+    .hero-bg { position: absolute; inset: 0; overflow: hidden; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+    .hero-bg::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(11,42,28,0.18) 0%, rgba(11,42,28,0.45) 40%, rgba(11,42,28,0.88) 100%);
+    }
+    .hero-inner { position: relative; z-index: 1; padding: 120px 0 40px; width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .eyebrow {
+      display: inline-block; letter-spacing: 0.12em; text-transform: uppercase;
+      font-size: 0.75rem; font-weight: 700; color: var(--sun); margin-bottom: 14px;
+    }
+    h1 {
+      font-family: Fraunces, Georgia, serif; font-weight: 650; font-size: clamp(2.1rem, 4.6vw, 4.1rem);
+      line-height: 1.08; letter-spacing: -0.02em; max-width: 16ch;
+    }
+    .hero p.lead { margin: 18px 0 24px; font-size: 1.12rem; max-width: 40ch; color: rgba(255,250,242,0.92); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-caption {
+      margin-top: 20px; font-size: 0.88rem; color: rgba(255,250,242,0.78);
+      max-width: 46ch;
+    }
+
+    section { padding: 72px 0; }
+    h2 { font-family: Fraunces, Georgia, serif; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.15; margin-bottom: 14px; }
+    .section-intro { color: var(--muted); max-width: 58ch; margin-bottom: 32px; font-size: 1.05rem; }
+    .about { background: var(--sand); }
+    .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: start; }
+    .about-card {
+      background: var(--white); border-radius: var(--radius); padding: 0 0 24px; box-shadow: var(--shadow);
+      border: 1px solid var(--line); overflow: hidden;
+    }
+    .about-card img { width: 100%; height: 220px; object-fit: cover; }
+    .about-card h3 { font-family: Fraunces, Georgia, serif; font-size: 1.35rem; margin: 18px 22px 10px; }
+    .about-card p { margin: 0 22px; color: var(--muted); }
+    .about-card p + p { margin-top: 12px; }
+
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px;
+    }
+    .shot { grid-column: span 2; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    .shot.wide { grid-column: span 3; }
+    .shot img { width: 100%; height: 240px; object-fit: cover; }
+    .shot.tall img { height: 280px; }
+    figcaption { padding: 12px 14px 16px; font-size: 0.9rem; color: var(--muted); }
+    figcaption strong { display: block; color: var(--ink); font-size: 1rem; margin-bottom: 2px; }
+    .caption-note { font-size: 0.86rem; color: var(--muted); margin-top: 18px; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card img { width: 100%; height: 160px; object-fit: cover; }
+    .card-body { padding: 18px 20px 22px; }
+    .card h3 { font-size: 1.12rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.96rem; }
+
+    .why { background: var(--turf-deep); color: var(--cream); }
+    .why .section-intro { color: rgba(255,250,242,0.78); }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .why .card { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.1); color: var(--cream); }
+    .why .card p { color: rgba(255,250,242,0.76); }
+    .why .card-body { padding: 22px; }
+    .why .icon {
+      width: 44px; height: 44px; border-radius: 12px; background: rgba(242,193,78,0.16); color: var(--sun);
+      display: grid; place-items: center; margin-bottom: 14px;
+    }
+
+    .cities { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      background: var(--white); border: 1px solid var(--line); border-radius: 999px;
+      padding: 8px 14px; font-weight: 600; font-size: 0.92rem;
+    }
+
+    .placeholder {
+      border: 1px dashed #c9b896; background: repeating-linear-gradient(-45deg, #fffdf8, #fffdf8 8px, #f4ead4 8px, #f4ead4 16px);
+      border-radius: var(--radius); padding: 28px; color: var(--muted);
+    }
+    .placeholder strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    .note { font-size: 0.92rem; margin-top: 8px; }
+
+    .cta {
+      background:
+        radial-gradient(800px 240px at 10% 0%, rgba(242,193,78,0.18), transparent 60%),
+        var(--sand);
+    }
+    .cta-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: start; }
+    .phone-xl { font-family: Fraunces, Georgia, serif; font-size: clamp(1.8rem, 3vw, 2.4rem); text-decoration: none; color: var(--turf-dark); }
+    .phone-xl:hover { color: var(--turf); }
+    form {
+      background: var(--white); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow);
+      border: 1px solid var(--line); display: grid; gap: 12px;
+    }
+    label { font-size: 0.88rem; font-weight: 600; }
+    input, textarea {
+      width: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+      font: inherit; background: #fffcf7; min-height: 44px;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    .form-note { font-size: 0.88rem; color: var(--muted); }
+    .form-success { display: none; background: #e8f4ea; color: var(--turf-dark); border-radius: 12px; padding: 12px 14px; font-weight: 600; }
+
+    footer { background: var(--turf-deep); color: rgba(255,250,242,0.8); padding: 36px 0 28px; }
+    .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+    .foot a { color: var(--sun-soft); text-decoration: none; }
+    .credits { margin-top: 18px; font-size: 0.78rem; line-height: 1.5; opacity: 0.75; max-width: 80ch; }
+    .credits a { color: inherit; text-decoration: underline; }
+    .sample-tag { margin-top: 14px; font-size: 0.8rem; opacity: 0.7; }
+
+    @media (max-width: 860px) {
+      nav ul { display: none; }
+      .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+      header.open nav ul {
+        display: flex; flex-direction: column; position: absolute; left: 0; right: 0; top: 72px;
+        background: var(--cream); padding: 16px 20px 20px; border-bottom: 1px solid var(--line); gap: 14px;
+      }
+      .about-grid, .cta-grid, .services-grid, .why-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .shot, .shot.wide { grid-column: span 1; }
+      .hero { min-height: 92vh; }
+      .nav-actions .btn-sun { display: none; }
+      .brand-name { font-size: 0.98rem; }
+      .brand-name span { font-size: 0.62rem; }
+      section { padding: 56px 0; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <path d="M3 16c2.2-3.2 4-5 6.2-5.2C11.8 10.6 13 13 15 13c1.5 0 2.6-1 4-3" stroke="#F2C14E" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M2 18h18" stroke="#F7F1E6" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="16.5" cy="6" r="2.1" fill="#F2C14E"/>
+          </svg>
+        </span>
+        <span class="brand-name">Bay Garden's<span data-en="Synthetic Grass Installation" data-es="Instalación de césped sintético">Synthetic Grass Installation</span></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#about" data-en="About" data-es="Nosotros">About</a></li>
+          <li><a href="#photos" data-en="Photos" data-es="Fotos">Photos</a></li>
+          <li><a href="#services" data-en="Services" data-es="Servicios">Services</a></li>
+          <li><a href="#why" data-en="Why us" data-es="Por qué nosotros">Why us</a></li>
+          <li><a href="#area" data-en="Service area" data-es="Área de servicio">Service area</a></li>
+          <li><a href="#contact" data-en="Contact" data-es="Contacto">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" type="button" id="langBtn" aria-label="Switch language">Español</button>
+        <a class="btn btn-sun" href="tel:+15103628539"><span class="full" data-en="Call " data-es="Llame al ">Call </span>(510) 362-8539</a>
+        <button class="menu-btn" type="button" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-bg">
+        <img src="photos/hero-backyard.jpg" alt="Sample photo of a sunny California yard with freshly installed synthetic grass" width="1600" height="900" />
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow">Hayward · East Bay · Césped sintético</p>
+        <h1 data-en="A lawn that stays green in the Hayward sun." data-es="Un jardín que se mantiene verde bajo el sol de Hayward.">A lawn that stays green in the Hayward sun.</h1>
+        <p class="lead" data-en="Bay Garden's installs synthetic grass for homes and yards across Hayward and the East Bay — a soft, evergreen lawn with far less watering, mowing, and weekend upkeep." data-es="Bay Garden's instala césped sintético para casas y patios en Hayward y el East Bay: un jardín verde y suave, con mucho menos riego, corte y mantenimiento de fin de semana.">Bay Garden's installs synthetic grass for homes and yards across Hayward and the East Bay — a soft, evergreen lawn with far less watering, mowing, and weekend upkeep.</p>
+        <div class="hero-actions">
+          <a class="btn btn-sun" href="tel:+15103628539" data-en="Call (510) 362-8539" data-es="Llame al (510) 362-8539">Call (510) 362-8539</a>
+          <a class="btn btn-ghost" href="#contact" data-en="Request a quote" data-es="Pedir una cotización">Request a quote</a>
+        </div>
+        <p class="hero-caption" data-en="Sample photos, your project photos go here." data-es="Fotos de muestra; aquí irían las fotos de sus trabajos.">Sample photos, your project photos go here.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow" style="color:var(--turf)">Hayward, California</p>
+          <h2 data-en="Local installers for yards that should stay green." data-es="Instaladores locales para jardines que merecen verse siempre verdes.">Local installers for yards that should stay green.</h2>
+          <p class="section-intro" data-en="Bay Garden's Synthetic Grass Installation is based in Hayward and serves homeowners around the East Bay. This sample page is built from the public Google listing. The photos on this page are demo images, not Bay Garden job photos — yours can replace them anytime." data-es="Bay Garden's Synthetic Grass Installation está en Hayward y atiende a familias del East Bay. Esta página de muestra se armó con la ficha pública de Google. Las fotos son imágenes de demostración, no trabajos de Bay Garden; las suyas pueden reemplazarlas cuando quiera.">Bay Garden's Synthetic Grass Installation is based in Hayward and serves homeowners around the East Bay. This sample page is built from the public Google listing. The photos on this page are demo images, not Bay Garden job photos — yours can replace them anytime.</p>
+        </div>
+        <aside class="about-card">
+          <img src="photos/front-yard.jpg" alt="Sample photo of a front yard with synthetic grass and a curved planting bed" width="1333" height="1000" />
+          <h3 data-en="A better backyard, without the weekly chore." data-es="Un mejor patio, sin la tarea de cada semana.">A better backyard, without the weekly chore.</h3>
+          <p data-en="Synthetic turf is a practical fit for East Bay summers: less watering, no mowing, and a yard that stays usable for kids, pets, and weekend gatherings." data-es="El césped sintético encaja bien con los veranos del East Bay: menos riego, sin cortar el pasto, y un patio listo para niños, mascotas y reuniones de fin de semana.">Synthetic turf is a practical fit for East Bay summers: less watering, no mowing, and a yard that stays usable for kids, pets, and weekend gatherings.</p>
+          <p data-en="Call or send a few photos of your yard to get a straightforward quote." data-es="Llame o envíe unas fotos de su patio para recibir una cotización clara.">Call or send a few photos of your yard to get a straightforward quote.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="photos">
+      <div class="wrap">
+        <h2 data-en="What a finished yard can look like" data-es="Así puede verse un patio terminado">What a finished yard can look like</h2>
+        <p class="section-intro" data-en="Sample photos, your project photos go here. These are free-license demo pictures so you can see the layout — they are not Bay Garden's own jobs." data-es="Fotos de muestra; aquí irían las fotos de sus trabajos. Son imágenes de demostración con licencia libre, para ver el diseño de la página; no son trabajos de Bay Garden.">Sample photos, your project photos go here. These are free-license demo pictures so you can see the layout — they are not Bay Garden's own jobs.</p>
+        <div class="gallery-grid">
+          <figure class="shot wide">
+            <img src="photos/hero-backyard.jpg" alt="Sample photo: California backyard with lush synthetic turf" width="1600" height="900" />
+            <figcaption><strong data-en="Backyard turf" data-es="Césped en el patio">Backyard turf</strong><span data-en="A residential yard that stays green in the sun." data-es="Un patio residencial que se mantiene verde bajo el sol.">A residential yard that stays green in the sun.</span></figcaption>
+          </figure>
+          <figure class="shot wide">
+            <img src="photos/putting-green.jpg" alt="Sample photo: backyard putting green of artificial grass" width="1200" height="1269" />
+            <figcaption><strong data-en="Putting green" data-es="Green de putting">Putting green</strong><span data-en="A compact backyard green with a true playing surface." data-es="Un green compacto de patio, con una superficie uniforme.">A compact backyard green with a true playing surface.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="photos/front-yard.jpg" alt="Sample photo: front-yard artificial grass installation" width="1333" height="1000" />
+            <figcaption><strong data-en="Front-yard makeover" data-es="Renovación del frente">Front-yard makeover</strong><span data-en="A finished entry lawn with planting beds and a clean edge." data-es="Un césped de entrada terminado, con jardineras y un borde limpio.">A finished entry lawn with planting beds and a clean edge.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="photos/play-area.jpg" alt="Sample photo: play area with trampoline on artificial grass" width="1400" height="934" />
+            <figcaption><strong data-en="Kids' play area" data-es="Área de juego para niños">Kids' play area</strong><span data-en="A soft, even surface for play — sample photo, not a local job." data-es="Una superficie suave y nivelada para jugar; foto de muestra, no es un trabajo local.">A soft, even surface for play — sample photo, not a local job.</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="photos/patio-turf.jpg" alt="Sample photo: patio seating on synthetic grass" width="1000" height="1500" />
+            <figcaption><strong data-en="Patio and small spaces" data-es="Patios y espacios pequeños">Patio and small spaces</strong><span data-en="Turf also works on patios, balconies, and tight outdoor rooms." data-es="El césped también funciona en patios, balcones y espacios chicos.">Turf also works on patios, balconies, and tight outdoor rooms.</span></figcaption>
+          </figure>
+        </div>
+        <p class="caption-note" data-en="Got photos of your work? Text them over and they can go on this page in place of these samples." data-es="¿Tiene fotos de sus trabajos? Envíelas por mensaje y pueden reemplazar estas muestras en la página.">Got photos of your work? Text them over and they can go on this page in place of these samples.</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2 data-en="Services" data-es="Servicios">Services</h2>
+        <p class="section-intro" data-en="The Google listing names this business for synthetic grass installation. The offerings below are typical turf services and can be edited to match the work you actually take on." data-es="La ficha de Google presenta este negocio como instalación de césped sintético. Los servicios de abajo son los típicos de este oficio y se pueden ajustar a lo que usted realmente ofrece.">The Google listing names this business for synthetic grass installation. The offerings below are typical turf services and can be edited to match the work you actually take on.</p>
+        <div class="services-grid">
+          <article class="card">
+            <img src="photos/front-yard.jpg" alt="" width="1333" height="1000" />
+            <div class="card-body">
+              <h3 data-en="Artificial grass installation" data-es="Instalación de césped artificial">Artificial grass installation</h3>
+              <p data-en="Front yards, backyards, and side lawns measured, prepped, and installed to look natural and drain well." data-es="Patios delanteros, traseros y laterales: medición, preparación e instalación para un acabado natural y buen drenaje.">Front yards, backyards, and side lawns measured, prepped, and installed to look natural and drain well.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="photos/turf-closeup.jpg" alt="" width="1000" height="750" />
+            <div class="card-body">
+              <h3 data-en="Pet turf" data-es="Césped para mascotas">Pet turf</h3>
+              <p data-en="Durable, easy-to-rinse turf made for dogs — a cleaner yard that stays green year-round." data-es="Césped resistente y fácil de enjuagar, pensado para perros: un patio más limpio que se mantiene verde todo el año.">Durable, easy-to-rinse turf made for dogs — a cleaner yard that stays green year-round.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="photos/putting-green.jpg" alt="" width="1200" height="1269" />
+            <div class="card-body">
+              <h3 data-en="Putting greens" data-es="Greens de putting">Putting greens</h3>
+              <p data-en="Custom backyard putting greens with a true roll, sized to the space you have." data-es="Greens de putting a la medida de su patio, con un rodado uniforme.">Custom backyard putting greens with a true roll, sized to the space you have.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="photos/play-area.jpg" alt="" width="1400" height="934" />
+            <div class="card-body">
+              <h3 data-en="Playground turf" data-es="Césped para áreas de juego">Playground turf</h3>
+              <p data-en="Soft, even play surfaces for kids' areas, daycares, and school yards." data-es="Superficies suaves y niveladas para zonas de niños, guarderías y patios escolares.">Soft, even play surfaces for kids' areas, daycares, and school yards.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="photos/hero-backyard.jpg" alt="" width="1600" height="900" />
+            <div class="card-body">
+              <h3 data-en="Backyard makeovers" data-es="Renovación de patios">Backyard makeovers</h3>
+              <p data-en="Replace a tired or patchy lawn with a finished outdoor space that looks good every day." data-es="Cambie un césped cansado o parcheado por un espacio exterior que se vea bien todos los días.">Replace a tired or patchy lawn with a finished outdoor space that looks good every day.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="photos/patio-turf.jpg" alt="" width="1000" height="1500" />
+            <div class="card-body">
+              <h3 data-en="Turf maintenance" data-es="Mantenimiento del césped">Turf maintenance</h3>
+              <p data-en="Brushing, rinsing, and simple upkeep so the lawn stays soft and upright after years of use." data-es="Cepillado, enjuague y un mantenimiento sencillo para que el césped se mantenga suave y erguido con el paso de los años.">Brushing, rinsing, and simple upkeep so the lawn stays soft and upright after years of use.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <h2 data-en="Why homeowners call us." data-es="Por qué nos llaman.">Why homeowners call us.</h2>
+        <p class="section-intro" data-en="This section is a starting point. We can swap in your own process, warranty details, and photos whenever you are ready." data-es="Esta sección es un punto de partida. Podemos poner su proceso, la garantía y sus fotos cuando usted quiera.">This section is a starting point. We can swap in your own process, warranty details, and photos whenever you are ready.</p>
+        <div class="why-grid">
+          <article class="card">
+            <div class="card-body">
+              <div class="icon" aria-hidden="true">☀️</div>
+              <h3 data-en="Built for California sun" data-es="Hecho para el sol de California">Built for California sun</h3>
+              <p data-en="A lawn that stays green through dry East Bay summers, without the constant watering a live lawn needs." data-es="Un jardín que se mantiene verde en los veranos secos del East Bay, sin el riego constante que pide el pasto natural.">A lawn that stays green through dry East Bay summers, without the constant watering a live lawn needs.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="icon" aria-hidden="true">📍</div>
+              <h3 data-en="Right here in Hayward" data-es="Aquí mismo en Hayward">Right here in Hayward</h3>
+              <p data-en="A local crew you can call, serving Hayward and nearby East Bay cities." data-es="Un equipo local al que puede llamar, que atiende Hayward y ciudades cercanas del East Bay.">A local crew you can call, serving Hayward and nearby East Bay cities.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="icon" aria-hidden="true">✅</div>
+              <h3 data-en="Clean, careful installs" data-es="Instalaciones limpias y cuidadosas">Clean, careful installs</h3>
+              <p data-en="Proper base work and drainage so the turf sits flat, looks natural, and holds up over time." data-es="Una base y un drenaje bien hechos para que el césped quede nivelado, se vea natural y dure.">Proper base work and drainage so the turf sits flat, looks natural, and holds up over time.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="area">
+      <div class="wrap">
+        <h2 data-en="Service area" data-es="Área de servicio">Service area</h2>
+        <p class="section-intro" data-en="Based in Hayward, with service throughout the East Bay. City list can be tightened or expanded to match the jobs you take." data-es="Con base en Hayward y servicio en todo el East Bay. La lista de ciudades se puede ajustar a los trabajos que usted acepta.">Based in Hayward, with service throughout the East Bay. City list can be tightened or expanded to match the jobs you take.</p>
+        <div class="cities">
+          <span class="chip">Hayward</span>
+          <span class="chip">Union City</span>
+          <span class="chip">Fremont</span>
+          <span class="chip">San Leandro</span>
+          <span class="chip">Castro Valley</span>
+          <span class="chip">San Lorenzo</span>
+          <span class="chip">Newark</span>
+          <span class="chip">Oakland</span>
+          <span class="chip">Alameda</span>
+          <span class="chip">East Bay</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" style="padding-top:0">
+      <div class="wrap">
+        <div class="placeholder">
+          <strong data-en="Reviews — placeholder" data-es="Reseñas — espacio reservado">Reviews — placeholder</strong>
+          <p data-en="The Google listing currently shows a 5.0 rating from 1 review. The review text was not available to include here, so this section is left open on purpose. No invented reviews or stats." data-es="La ficha de Google muestra ahora una calificación de 5.0 con 1 reseña. No estaba disponible el texto de la reseña, así que esta sección se deja en blanco a propósito. No se inventaron reseñas ni cifras.">The Google listing currently shows a 5.0 rating from 1 review. The review text was not available to include here, so this section is left open on purpose. No invented reviews or stats.</p>
+          <p class="note" data-en="Real customer quotes can go here once you have them." data-es="Aquí pueden ir comentarios reales de clientes cuando los tenga.">Real customer quotes can go here once you have them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="wrap cta-grid">
+        <div>
+          <p class="eyebrow" style="color:var(--turf)">Hayward, CA</p>
+          <h2 data-en="Ready for a greener yard?" data-es="¿Listo para un jardín más verde?">Ready for a greener yard?</h2>
+          <p class="section-intro" data-en="Call to talk through your space, or leave a message with the form. Text us new photos anytime." data-es="Llame para hablar de su espacio, o deje un mensaje en el formulario. Envíenos fotos nuevas por mensaje cuando quiera.">Call to talk through your space, or leave a message with the form. Text us new photos anytime.</p>
+          <p><a class="phone-xl" href="tel:+15103628539">(510) 362-8539</a></p>
+          <p class="note" data-en="Click to call from your phone. Text us new photos anytime." data-es="Toque para llamar desde su teléfono. Envíenos fotos nuevas por mensaje cuando quiera.">Click to call from your phone. Text us new photos anytime.</p>
+        </div>
+        <form id="quoteForm" action="#" method="post">
+          <p style="font-family:Fraunces,Georgia,serif;font-size:1.35rem" data-en="Request a quote" data-es="Pedir una cotización">Request a quote</p>
+          <p class="form-note" data-en="Form placeholder — not connected yet. Nothing is sent from this sample page." data-es="Formulario de muestra — todavía no está conectado. Desde esta página de prueba no se envía nada.">Form placeholder — not connected yet. Nothing is sent from this sample page.</p>
+          <label for="name" data-en="Name" data-es="Nombre">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" />
+          <label for="phone" data-en="Phone" data-es="Teléfono">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" />
+          <label for="email" data-en="Email" data-es="Correo">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" />
+          <label for="message" data-en="Tell us about your yard" data-es="Cuéntenos sobre su patio">Tell us about your yard</label>
+          <textarea id="message" name="message"></textarea>
+          <button class="btn btn-green" type="submit" data-en="Send request (placeholder)" data-es="Enviar solicitud (muestra)">Send request (placeholder)</button>
+          <div class="form-success" id="formNote"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <strong style="color:#fff">Bay Garden's Synthetic Grass Installation</strong><br />
+          Hayward, CA 94544<br />
+          <a href="tel:+15103628539">(510) 362-8539</a>
+        </div>
+        <div data-en="Hayward and the East Bay" data-es="Hayward y el East Bay">Hayward and the East Bay</div>
+      </div>
+      <p class="sample-tag" data-en="Sample homepage for review — not the live site. Sample photos, your project photos go here." data-es="Página de inicio de muestra, para revisión — no es el sitio en vivo. Fotos de muestra; aquí irían las fotos de sus trabajos.">Sample homepage for review — not the live site. Sample photos, your project photos go here.</p>
+      <p class="credits">
+        Photo credits (demo images, not Bay Garden jobs):
+        backyard — Sarah Stierch, <a href="https://commons.wikimedia.org/wiki/File:Artificial_turf_yard_in_Sonoma,_California_-_Sarah_Stierch.jpg">Wikimedia Commons</a>, CC BY 4.0;
+        front yard and putting green — ProGreenGrass, Wikimedia Commons, CC BY-SA 4.0;
+        play area — Quang Nguyen Vinh, <a href="https://www.pexels.com/photo/recreational-garden-against-mountains-11669598/">Pexels</a>;
+        patio — Darine Dronga, Wikimedia Commons, CC BY-SA 4.0;
+        turf close-up — Engin Akyurt, <a href="https://www.pexels.com/photo/artificial-green-grass-on-the-ground-14169364/">Pexels</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var lang = "en";
+      var btn = document.getElementById("langBtn");
+      var header = document.querySelector("header");
+      var menuBtn = document.getElementById("menuBtn");
+
+      function applyLang(next) {
+        lang = next;
+        document.documentElement.lang = next;
+        document.querySelectorAll("[data-en][data-es]").forEach(function (el) {
+          el.textContent = el.getAttribute("data-" + next);
+        });
+        btn.textContent = next === "en" ? "Español" : "English";
+      }
+
+      btn.addEventListener("click", function () {
+        applyLang(lang === "en" ? "es" : "en");
+      });
+      menuBtn.addEventListener("click", function () {
+        header.classList.toggle("open");
+      });
+      document.querySelectorAll("nav a").forEach(function (a) {
+        a.addEventListener("click", function () { header.classList.remove("open"); });
+      });
+
+      document.getElementById("quoteForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var note = document.getElementById("formNote");
+        note.style.display = "block";
+        note.textContent = lang === "es"
+          ? "Este formulario es solo una muestra y no envía nada todavía."
+          : "This form is only a placeholder and does not send anything yet.";
+      });
+    })();
+  </script>
+</body>
+</html>

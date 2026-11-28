@@ -1,0 +1,43 @@
+Sample photos used on this mockup (not Bay Garden project photos).
+
+hero-backyard.jpg
+  Artificial turf yard in Sonoma, California
+  Photo: Sarah Stierch (Missvain)
+  Source: Wikimedia Commons
+  License: CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Artificial_turf_yard_in_Sonoma,_California_-_Sarah_Stierch.jpg
+
+front-yard.jpg
+  Artificial grass in the front yard
+  Photo: ProGreenGrass
+  Source: Wikimedia Commons
+  License: CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Artificial_grass_in_the_front_yard.jpg
+
+putting-green.jpg
+  Artificial Putting Green
+  Photo: ProGreenGrass
+  Source: Wikimedia Commons
+  License: CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Artificial_Putting_Green.JPG
+
+play-area.jpg
+  Recreational garden with artificial grass, trampoline, and jacuzzi
+  Photo: Quang Nguyen Vinh
+  Source: Pexels
+  License: Pexels License (free to use)
+  https://www.pexels.com/photo/recreational-garden-against-mountains-11669598/
+
+patio-turf.jpg
+  Artificial Grass - PerfectLawn Series - Balcony Makeover
+  Photo: Darine Dronga
+  Source: Wikimedia Commons
+  License: CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Artificial_Grass_-_PerfectLawn_Series_-_Balcony_Makeover.jpg
+
+turf-closeup.jpg
+  Artificial green grass on the ground
+  Photo: Engin Akyurt
+  Source: Pexels
+  License: Pexels License (free to use)
+  https://www.pexels.com/photo/artificial-green-grass-on-the-ground-14169364/
